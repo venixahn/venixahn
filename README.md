@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="banner.webp" alt="venix profile banner" width="100%" />
+  <img src="assets/banner.webp" alt="venix profile banner" width="100%" />
 </div>
 
 # Hey, I'm venix 👋
