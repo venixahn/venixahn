@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="banner.webp" alt="venix profile banner" width="100%" />
+</div>
+
 # Hey, I'm venix 👋
 
 Software engineer, builder, and lifelong learner.
